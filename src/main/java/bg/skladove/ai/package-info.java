@@ -8,12 +8,12 @@
  *
  * <ul>
  *   <li>{@link bg.skladove.ai.KnnPriceModel} — самият модел и проверката му (leave-one-out);</li>
- *   <li>{@link bg.skladove.ai.PriceRecommendationService} — събира данните от базата и примерния набор;</li>
- *   <li>{@link bg.skladove.ai.PriceRecommendationController} — JSON за бутона във формата за склад;</li>
- *   <li>{@link bg.skladove.ai.PriceModelController} — страница с резултатите от проверката;</li>
+ *   <li>{@link bg.skladove.service.PriceRecommendationService} — събира данните от базата и примерния набор;</li>
+ *   <li>{@link bg.skladove.controller.PriceRecommendationController} — JSON за бутона във формата за склад;</li>
+ *   <li>{@link bg.skladove.controller.PriceModelController} — страница с резултатите от проверката;</li>
  *   <li>{@link bg.skladove.ai.WarehouseScorer} — оценка доколко склад отговаря на изискванията;</li>
- *   <li>{@link bg.skladove.ai.WarehouseRecommendationService} и
- *       {@link bg.skladove.ai.WarehouseRecommendationController} — препоръка на склад за агента.</li>
+ *   <li>{@link bg.skladove.service.WarehouseRecommendationService} и
+ *       {@link bg.skladove.controller.WarehouseRecommendationController} — препоръка на склад за агента.</li>
  * </ul>
  */
 package bg.skladove.ai;

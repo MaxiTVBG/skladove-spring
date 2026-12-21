@@ -1,9 +1,14 @@
 
 package bg.skladove.notification;
 
-import bg.skladove.user.AppUser;
-import bg.skladove.user.AppUserRepository;
-import bg.skladove.user.Role;
+import bg.skladove.service.NotificationService;
+
+import bg.skladove.model.Notification;
+import bg.skladove.repository.NotificationRepository;
+
+import bg.skladove.model.AppUser;
+import bg.skladove.repository.AppUserRepository;
+import bg.skladove.enums.Role;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
