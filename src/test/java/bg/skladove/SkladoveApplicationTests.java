@@ -1,7 +1,7 @@
 package bg.skladove;
 
-import bg.skladove.user.AppUserRepository;
-import bg.skladove.user.Role;
+import bg.skladove.repository.AppUserRepository;
+import bg.skladove.enums.Role;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;

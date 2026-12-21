@@ -1,6 +1,10 @@
 package bg.skladove.ai;
 
-import bg.skladove.warehouse.Warehouse;
+import bg.skladove.dto.WarehouseRequest;
+
+import bg.skladove.enums.ClimateClass;
+
+import bg.skladove.model.Warehouse;
 
 import java.math.BigDecimal;
 import java.util.ArrayList;
@@ -22,7 +26,7 @@ import java.util.stream.Collectors;
  *
  * Класът не зависи от Spring и базата, затова се тества с обикновени JUnit тестове.
  */
-final class WarehouseScorer {
+public final class WarehouseScorer {
 
     static final double WEIGHT_AREA = 0.30;
     static final double WEIGHT_CLIMATE = 0.30;
@@ -47,10 +51,10 @@ final class WarehouseScorer {
     }
 
     /** Резултат от оценката на един склад. */
-    record Score(int percent, boolean suitable, List<String> pros, List<String> cons) {
+    public record Score(int percent, boolean suitable, List<String> pros, List<String> cons) {
     }
 
-    static Score score(WarehouseRequest request, Warehouse w) {
+    public static Score score(WarehouseRequest request, Warehouse w) {
         List<String> pros = new ArrayList<>();
         List<String> cons = new ArrayList<>();
 

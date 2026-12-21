@@ -1,8 +1,8 @@
 package bg.skladove.config;
 
-import bg.skladove.user.AppUser;
-import bg.skladove.user.AppUserRepository;
-import bg.skladove.user.Role;
+import bg.skladove.model.AppUser;
+import bg.skladove.repository.AppUserRepository;
+import bg.skladove.enums.Role;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.springframework.beans.factory.annotation.Value;

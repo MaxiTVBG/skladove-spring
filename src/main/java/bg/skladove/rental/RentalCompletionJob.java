@@ -1,5 +1,9 @@
 package bg.skladove.rental;
 
+import bg.skladove.service.RentalCompletionService;
+
+import bg.skladove.SkladoveApplication;
+
 import org.springframework.boot.context.event.ApplicationReadyEvent;
 import org.springframework.context.event.EventListener;
 import org.springframework.scheduling.annotation.Scheduled;

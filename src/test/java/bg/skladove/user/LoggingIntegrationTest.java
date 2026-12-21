@@ -1,6 +1,11 @@
 
 package bg.skladove.user;
 
+import bg.skladove.controller.UserProfileController;
+import bg.skladove.enums.Role;
+import bg.skladove.model.AppUser;
+import bg.skladove.repository.AppUserRepository;
+
 import org.apache.logging.log4j.Level;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.core.LogEvent;

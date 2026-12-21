@@ -1,14 +1,14 @@
 package bg.skladove;
 
-import bg.skladove.rental.RentalContract;
-import bg.skladove.rental.RentalContractRepository;
-import bg.skladove.rental.RentalService;
-import bg.skladove.rental.RentalStatus;
-import bg.skladove.user.AppUser;
-import bg.skladove.user.AppUserRepository;
-import bg.skladove.user.Role;
-import bg.skladove.warehouse.Warehouse;
-import bg.skladove.warehouse.WarehouseRepository;
+import bg.skladove.model.RentalContract;
+import bg.skladove.repository.RentalContractRepository;
+import bg.skladove.service.RentalService;
+import bg.skladove.enums.RentalStatus;
+import bg.skladove.model.AppUser;
+import bg.skladove.repository.AppUserRepository;
+import bg.skladove.enums.Role;
+import bg.skladove.model.Warehouse;
+import bg.skladove.repository.WarehouseRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

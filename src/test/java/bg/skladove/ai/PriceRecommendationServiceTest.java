@@ -1,7 +1,14 @@
 package bg.skladove.ai;
 
-import bg.skladove.warehouse.Warehouse;
-import bg.skladove.warehouse.WarehouseRepository;
+import bg.skladove.dto.PriceFeatures;
+import bg.skladove.dto.PriceRecommendation;
+import bg.skladove.dto.PriceSample;
+import bg.skladove.service.PriceRecommendationService;
+
+import bg.skladove.enums.ClimateClass;
+
+import bg.skladove.model.Warehouse;
+import bg.skladove.repository.WarehouseRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
