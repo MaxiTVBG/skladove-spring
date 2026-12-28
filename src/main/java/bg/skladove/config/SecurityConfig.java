@@ -1,5 +1,7 @@
 package bg.skladove.config;
 
+import bg.skladove.enums.Role;
+
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

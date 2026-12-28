@@ -1,5 +1,10 @@
 package bg.skladove.ai;
 
+import bg.skladove.dto.ModelEvaluation;
+import bg.skladove.dto.PriceFeatures;
+import bg.skladove.dto.PriceRecommendation;
+import bg.skladove.dto.PriceSample;
+
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 import java.util.ArrayList;
@@ -37,10 +42,10 @@ public final class KnnPriceModel {
     // Климатът и категорията тежат най-много, защото най-силно променят цената на м²;
     // площта вече е отчетена чрез цената на м², затова тежи по-малко.
     // Стойностите са избрани чрез сравнение на няколко варианта с leave-one-out.
-    static final double WEIGHT_AREA = 1.0;
-    static final double WEIGHT_HEIGHT = 0.3;
-    static final double WEIGHT_CATEGORY = 2.0;
-    static final double WEIGHT_CLIMATE = 4.0;
+    public static final double WEIGHT_AREA = 1.0;
+    public static final double WEIGHT_HEIGHT = 0.3;
+    public static final double WEIGHT_CATEGORY = 2.0;
+    public static final double WEIGHT_CLIMATE = 4.0;
 
     private static final double MAX_DISTANCE =
             Math.sqrt(WEIGHT_AREA + WEIGHT_HEIGHT + WEIGHT_CATEGORY + WEIGHT_CLIMATE);

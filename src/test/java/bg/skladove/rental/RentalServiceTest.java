@@ -1,13 +1,19 @@
 package bg.skladove.rental;
 
-import bg.skladove.notification.Notification;
-import bg.skladove.notification.NotificationService;
-import bg.skladove.user.AppUser;
-import bg.skladove.user.AppUserRepository;
-import bg.skladove.user.Role;
-import bg.skladove.warehouse.Warehouse;
-import bg.skladove.warehouse.WarehouseAvailabilityService;
-import bg.skladove.warehouse.WarehouseRepository;
+import bg.skladove.service.RentalService;
+
+import bg.skladove.enums.RentalStatus;
+import bg.skladove.model.RentalContract;
+import bg.skladove.repository.RentalContractRepository;
+
+import bg.skladove.model.Notification;
+import bg.skladove.service.NotificationService;
+import bg.skladove.model.AppUser;
+import bg.skladove.repository.AppUserRepository;
+import bg.skladove.enums.Role;
+import bg.skladove.model.Warehouse;
+import bg.skladove.service.WarehouseAvailabilityService;
+import bg.skladove.repository.WarehouseRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;

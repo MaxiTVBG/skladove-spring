@@ -1,6 +1,10 @@
 package bg.skladove.ai;
 
-import bg.skladove.warehouse.Warehouse;
+import bg.skladove.dto.WarehouseRequest;
+
+import bg.skladove.enums.ClimateClass;
+
+import bg.skladove.model.Warehouse;
 import org.junit.jupiter.api.Test;
 
 import java.math.BigDecimal;

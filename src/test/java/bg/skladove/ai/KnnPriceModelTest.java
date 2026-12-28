@@ -1,5 +1,12 @@
 package bg.skladove.ai;
 
+import bg.skladove.dto.ModelEvaluation;
+import bg.skladove.dto.PriceFeatures;
+import bg.skladove.dto.PriceRecommendation;
+import bg.skladove.dto.PriceSample;
+
+import bg.skladove.enums.ClimateClass;
+
 import org.junit.jupiter.api.Test;
 
 import java.math.BigDecimal;

@@ -1,9 +1,15 @@
 package bg.skladove.rental;
 
-import bg.skladove.warehouse.Warehouse;
-import bg.skladove.warehouse.WarehouseAvailabilityService;
-import bg.skladove.warehouse.WarehouseRepository;
-import bg.skladove.warehouse.WarehouseStatus;
+import bg.skladove.service.RentalCompletionService;
+
+import bg.skladove.enums.RentalStatus;
+import bg.skladove.model.RentalContract;
+import bg.skladove.repository.RentalContractRepository;
+
+import bg.skladove.model.Warehouse;
+import bg.skladove.service.WarehouseAvailabilityService;
+import bg.skladove.repository.WarehouseRepository;
+import bg.skladove.enums.WarehouseStatus;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
